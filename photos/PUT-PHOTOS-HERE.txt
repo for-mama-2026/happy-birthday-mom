@@ -1,0 +1,12 @@
+Put your photos in this folder, named by number in the order you want them:
+
+  1.jpg  2.jpg  3.jpg  4.jpg ...
+
+- Photo 1 is also the round photo at the top of the page.
+- .jpg, .jpeg, .png and .webp all work.
+- iPhone photos in .HEIC format will NOT show in most browsers.
+  On iPhone: Settings > Camera > Formats > "Most Compatible",
+  or just AirDrop/email them to yourself, which usually converts them to JPG.
+- Keep each photo under ~2-3 MB so the site loads quickly in Pakistan.
+- Optional: name a photo from your London trip "london.jpg" and it will show on the London memory note.
+- Captions are in index.html: search for "captions:" and edit the lines in order.
